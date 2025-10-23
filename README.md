@@ -1,7 +1,7 @@
 ### Hi Hi!... 👋
 ## Welcome to my GitHub Profile 
 
-I am Omotola, a passionate Multi-Asset Specialist and Data Engineer driven by innovation and a desire to make an impact.  I enjoy delivering strategic market insights that empower high-stakes financial decisions. 
+I am Omotola, a passionate Equities and Commodities Specialist and Data Engineer driven by innovation and a desire to make an impact.  I enjoy delivering strategic market insights that empower high-stakes financial decisions. 
 
 <picture>
  <source media="(prefers-color-scheme: dark)" srcset="https://omotola-olasope.github.io/assets/img/IMG_9985.jpeg">
@@ -27,7 +27,7 @@ I am Omotola, a passionate Multi-Asset Specialist and Data Engineer driven by in
 
 **My proudest contributions:**
 
-* Proactively engaged with over 100 clients in less than 7 weeks, providing insights and guidance on relevant Bloomberg tools across global asset classes.
+* Proactively engaged with over 400 clients in less than 7 weeks, providing insights and guidance on relevant Bloomberg tools across global asset classes.
 * **Increased reporting efficiency and accuracy by 80%** by automating weekly report generation and delivery through a dynamic data pipeline. This innovative solution **saved clients a remarkable 4 days of manual work per week**, allowing them to focus on higher-value tasks.
 * **Reduced crime rate in Lagos, Nigeria by 20%** through meticulous data analysis and insights (2019-2020).
 * **Enhanced data integrity by 65%** by collaborating with analysts to implement robust data quality processes.
